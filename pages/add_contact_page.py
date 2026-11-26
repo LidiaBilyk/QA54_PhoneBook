@@ -4,6 +4,9 @@ from selenium.webdriver.support.wait import WebDriverWait
 
 from pages.base_page import BasePage
 
+import logging
+
+logger = logging.getLogger(__name__)
 
 class ContactPage(BasePage):
     ADD_CONTACT_BUTTON = (By.CSS_SELECTOR, "[href='/add']")
@@ -16,6 +19,7 @@ class ContactPage(BasePage):
     SAVE_BUTTON = (By.XPATH, "//button[contains(.,'Save')]")
 
     def open_contact_form(self):
+        logger.info(f"Opening login form")
         self.click(self.ADD_CONTACT_BUTTON)
 
     def fill_first_name_field(self, first_name):
@@ -58,6 +62,7 @@ class ContactPage(BasePage):
         card = self.driver.find_element(By.XPATH, f"//h3[contains(text(), '{phone}')]/..").click()
 
     def create_contact_steps(self, contact):
+        logger.info(f"Creating contact: {contact.phone}")
         self.open_contact_form()
         self.fill_contact_form(contact)
         self.submit_contact()

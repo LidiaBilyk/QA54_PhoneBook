@@ -4,7 +4,9 @@ from selenium.webdriver.support import expected_conditions
 from selenium.webdriver.support.wait import WebDriverWait
 
 from pages.base_page import BasePage
+import logging
 
+logger = logging.getLogger(__name__)
 
 class LoginPage(BasePage):
     LOGIN_LINK = (By.CSS_SELECTOR, "a[href='/login']")
@@ -14,6 +16,7 @@ class LoginPage(BasePage):
     SIGN_OUT_BUTTON = (By.XPATH, "//*[text()='Sign Out']")
 
     def open_login_page(self):
+        logger.info(f"Opening login page")
         self.click(self.LOGIN_LINK)
 
     def fill_email_field(self, email):

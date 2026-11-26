@@ -1,4 +1,8 @@
+import logging
+
 from pages.login_page import LoginPage
+
+logger = logging.getLogger()
 
 VALID_EMAIL = "test1@gg.com"
 INVALID_EMAIL = "test1gg.com"
@@ -8,6 +12,7 @@ INVALID_PASSWORD = "Aa1234"
 
 def test_valid_login_success(driver):
     login_page = LoginPage(driver)
+    logger.info("Testing successful registration")
     login_page.open_login_page()
     login_page.fill_email_field(VALID_EMAIL)
     login_page.fill_password_field(VALID_PASSWORD)
@@ -16,6 +21,7 @@ def test_valid_login_success(driver):
 
 def test_with_wrong_email(driver):
     login_page = LoginPage(driver)
+    logger.info("Testing wrong email registration")
     login_page.open_login_page()
     login_page.fill_email_field(INVALID_EMAIL)
     login_page.fill_password_field(VALID_PASSWORD)
@@ -25,6 +31,7 @@ def test_with_wrong_email(driver):
 
 def test_with_valid_email_and_invalid_password(driver):
     login_page = LoginPage(driver)
+    logger.info("Testing invalid email registration")
     login_page.open_login_page()
     login_page.fill_email_field(VALID_EMAIL)
     login_page.fill_password_field(INVALID_PASSWORD)

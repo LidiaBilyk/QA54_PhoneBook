@@ -1,4 +1,8 @@
+import logging
+
 from pages.registration_page import RegistrationPage
+
+logger = logging.getLogger()
 
 VALID_EMAIL = "test12377@gg.com"
 INVALID_EMAIL = "test1gg.com"

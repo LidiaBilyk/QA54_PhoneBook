@@ -1,3 +1,4 @@
+import logging
 import time
 
 from selenium.webdriver.common.by import By
@@ -6,7 +7,7 @@ from selenium.webdriver.support.wait import WebDriverWait
 
 from pages.base_page import BasePage
 
-
+logger = logging.getLogger(__name__)
 class ContactsPage(BasePage):
     CONTACTS_LINK = (By.CSS_SELECTOR, "[href='/contacts']")
     CONTACTS_CARDS = (By.CLASS_NAME, "contact-item_card__2SOIM")
@@ -27,6 +28,7 @@ class ContactsPage(BasePage):
         time.sleep(1)
 
     def get_contact_card(self, phone):
+        logger.info(f"Opening contact details card: {phone}")
         return self.find(f"//h3[text()='{phone}']")
 
     def get_contact_cards_number(self):
@@ -45,12 +47,14 @@ class ContactsPage(BasePage):
         return By.XPATH, f"//h3[contains(text(), '{phone}')]"
 
     def open_edit_contact_mode(self):
+        logger.info(f"Opening edit mode")
         self.click(self.EDIT_BUTTON)
 
     def set_edit_mode(self, locator, value):
         self.fill(locator, value)
 
     def submit_edit(self):
+        logger.info(f"Submitting edit mode")
         self.click(self.SAVE_BUTTON)
         time.sleep(1)
 
@@ -67,14 +71,36 @@ class ContactsPage(BasePage):
         return card.text.split()[3]
 
     def remove_current_contact(self):
+        logger.info(f"Removing current contact")
         self.click(self.REMOVE_BUTTON)
         time.sleep(1)
 
     def open_first_contact(self):
+        logger.info(f"Opening first contact")
         cards = self.driver.find_elements(*self.CONTACTS_CARDS)
         cards[0].click()
 
     def remove_all_contacts(self):
+        logger.info(f"Removing all contacts")
         while self.get_contact_cards_number() > 0:
             self.open_first_contact()
             self.remove_current_contact()
+
+    def contact_address_updated(self):
+        address_icon = self.driver.find_element(
+            By.CSS_SELECTOR,
+            "[class*='contact-item-detailed_card'] img[alt='buildings']"
+        )
+        raw_address = self.driver.execute_script(
+            """
+            let node = arguments[0].nextSibling;
+            let text = '';
+            while (node && node.nodeName !== 'BR') {
+                text += node.textContent;
+                node = node.nextSibling;
+            }
+            return text;
+            """,
+            address_icon
+        )
+        return raw_address.strip()
