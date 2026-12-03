@@ -1,6 +1,14 @@
+import os
+import re
+from datetime import datetime
+from pathlib import Path
+
+import allure
 import pytest
 from selenium import webdriver
 import logging
+
+from selenium.webdriver.support.event_firing_webdriver import EventFiringWebDriver
 
 from pages.add_contact_page import ContactPage
 from pages.contacts_page import ContactsPage
@@ -8,18 +16,39 @@ from pages.login_page import LoginPage
 from tests.test_edit_contact import create_contact
 from tests.test_login import VALID_EMAIL, VALID_PASSWORD
 from utils.logger_config import configure_logger
+from utils.selenium_listener import EventSeleniumListener
 
 configure_logger()
 logger = logging.getLogger(__name__)
+SCREENSHOTS_DIR = Path(__file__).parent / "screenshots"
+
+def pytest_addoption(parser):
+    parser.addoption(
+        "--browser",
+        action="store",
+        default="chrome",
+        choices=["chrome", "firefox", "edge"],
+        help="browser to run tests on Chrome or Firefox"
+    )
+
 
 @pytest.fixture
-def driver():
+def driver(request):
+    browser_name = request.config.getoption("browser").lower()
     logger.info("Starting browser")
-    driver = webdriver.Chrome()
+    if browser_name == "chrome":
+        driver = webdriver.Chrome()
+    elif browser_name == "firefox":
+        driver = webdriver.Firefox()
+    elif browser_name == "edge":
+        driver = webdriver.Edge()
+    else:
+        raise Exception(f" browser_name:{browser_name}")
+    # driver = webdriver.Chrome()
     driver.implicitly_wait(10)
     driver.maximize_window()
     driver.get("https://telranedu.pages.dev/")
-    yield driver
+    yield EventFiringWebDriver(driver, EventSeleniumListener())
     logger.info("Ending browser")
     driver.quit()
 
@@ -47,4 +76,30 @@ def ensure_min_contacts(authentification):
         contact_page.create_contact_steps(create_contact())
         contacts_page.open_contact_list()
     return authentification
+
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_makereport(item, call):
+    outcome = yield
+    report = outcome.get_result()
+    setattr(item, "report_" + report.when, report)
+
+@pytest.fixture(autouse=True)
+def save_screenshot(request, driver):
+    yield
+    setup_report = getattr(request.node, "report_setup", None)
+    call_report = getattr(request.node, "report_call", None)
+    failed = (setup_report and setup_report.failed) or (call_report and call_report.failed)
+
+    if not failed:
+        return
+
+    SCREENSHOTS_DIR.mkdir(exist_ok=True)
+    timestamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
+    safe_test_name = re.sub(r'[<>:"/\\|?*]', "_", request.node.name)
+    filename = f"{safe_test_name}_{timestamp}.png"
+    screenshot_path = SCREENSHOTS_DIR / filename
+    logger.error("Test failed: %s", request.node.nodeid)
+    if driver.save_screenshot(str(screenshot_path)):
+        logger.info("Screenshot saved: %s", screenshot_path)
+        allure.attach.file(str(screenshot_path), name="screenshots",attachment_type=allure.attachment_type.PNG)
 

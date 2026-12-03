@@ -1,3 +1,4 @@
+import allure
 import pytest
 import logging
 from faker import Faker
@@ -18,7 +19,8 @@ def create_contact():
         fake.sentence(nb_words=2))
 
 
-
+@allure.title("TEST edit contact name")
+@allure.description("User with valid contact name")
 def test_edit_contact_name_field(authentification):
     contact_page = ContactPage(authentification)
     contacts_page = ContactsPage(authentification)

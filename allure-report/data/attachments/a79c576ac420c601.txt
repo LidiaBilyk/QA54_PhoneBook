@@ -1,0 +1,4 @@
+2026-12-03 20:29:32,022-INFO-conftest-Starting browser
+2026-12-03 20:29:33,528-INFO-root-Testing invalid email registration
+2026-12-03 20:29:33,529-INFO-pages.login_page-Opening login page
+2026-12-03 20:29:35,525-INFO-conftest-Ending browser
