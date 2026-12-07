@@ -5,7 +5,7 @@ on:
 
 jobs:
   test-chrome:
-    runs-on: ubuntu-
+    runs-on: ubuntu
 
     steps:
       - uses: actions/checkout@v4
