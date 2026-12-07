@@ -19,7 +19,7 @@ jobs:
 
 
   test-edge:
-    runs-on: windows11
+    runs-on: x64
 
     steps:
       - uses: actions/checkout@v4
