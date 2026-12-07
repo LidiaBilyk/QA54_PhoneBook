@@ -17,9 +17,22 @@ jobs:
 
       - run: pytest tests/test_login.py --browser chrome --headless --alluredir=allure-results
 
+      - run: pytest tests/test_login.py --browser chrome --headless --alluredir=allure-results
+
+      - name: Upload diagnostic (Chrome)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chrome-diagnostics
+          path: |
+            logs/
+            screenshots/
+            allure-results/
+          if-no-files-found: ignore
+
 
   test-edge:
-    runs-on: x64
+    runs-on: x64windows-latest
 
     steps:
       - uses: actions/checkout@v4

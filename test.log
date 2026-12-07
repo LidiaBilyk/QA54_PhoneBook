@@ -1,0 +1,293 @@
+2026-11-23 20:55:34,568 - conftest - INFO - Starting browser
+2026-11-23 20:55:35,571 - pages.login_page - INFO - Opening login page
+2026-11-23 20:55:36,238 - tests.test_edit_contact - INFO - test_edit_contact_phone_field starts
+2026-11-23 20:55:36,239 - pages.add_contact_page - INFO - Creating contact: 05797671579
+2026-11-23 20:55:36,239 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 20:55:38,404 - pages.contacts_page - INFO - Opening edit mode
+2026-11-23 20:55:38,493 - pages.contacts_page - INFO - Submitting edit mode
+2026-11-23 20:55:39,546 - conftest - INFO - Ending browser
+2026-11-23 21:05:24,896 - conftest - INFO - Starting browser
+2026-11-23 21:05:25,671 - pages.login_page - INFO - Opening login page
+2026-11-23 21:05:25,947 - tests.test_contact_page - INFO - test_add_contact_success starts
+2026-11-23 21:05:25,947 - pages.add_contact_page - INFO - Creating contact: 0987654313785
+2026-11-23 21:05:25,947 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:05:27,682 - conftest - INFO - Ending browser
+2026-11-23 21:39:42,047 - conftest - INFO - Starting browser
+2026-11-23 21:39:43,150 - pages.login_page - INFO - Opening login page
+2026-11-23 21:39:43,435 - tests.test_contact_page - INFO - test_add_contact_success starts
+2026-11-23 21:39:43,436 - pages.add_contact_page - INFO - Creating contact: 0987654377354
+2026-11-23 21:39:43,436 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:39:45,335 - conftest - INFO - Ending browser
+2026-11-23 21:39:47,512 - conftest - INFO - Starting browser
+2026-11-23 21:39:48,203 - pages.login_page - INFO - Opening login page
+2026-11-23 21:39:48,484 - pages.add_contact_page - INFO - Creating contact: 05650498414
+2026-11-23 21:39:48,484 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:39:50,267 - conftest - INFO - Ending browser
+2026-11-23 21:39:52,392 - conftest - INFO - Starting browser
+2026-11-23 21:39:53,125 - pages.login_page - INFO - Opening login page
+2026-11-23 21:39:53,401 - pages.add_contact_page - INFO - Creating contact: 05194162933
+2026-11-23 21:39:53,402 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:40:04,799 - conftest - INFO - Ending browser
+2026-11-23 21:40:06,951 - conftest - INFO - Starting browser
+2026-11-23 21:40:07,702 - pages.login_page - INFO - Opening login page
+2026-11-23 21:40:07,964 - conftest - INFO - Ending browser
+2026-11-23 21:40:10,060 - conftest - INFO - Starting browser
+2026-11-23 21:40:10,754 - pages.login_page - INFO - Opening login page
+2026-11-23 21:40:11,048 - pages.add_contact_page - INFO - Creating contact: 
+2026-11-23 21:40:11,049 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:40:12,993 - conftest - INFO - Ending browser
+2026-11-23 21:40:15,153 - conftest - INFO - Starting browser
+2026-11-23 21:40:15,946 - pages.login_page - INFO - Opening login page
+2026-11-23 21:40:16,184 - pages.add_contact_page - INFO - Creating contact: 05502502478
+2026-11-23 21:40:16,185 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:40:17,998 - pages.contacts_page - INFO - Opening edit mode
+2026-11-23 21:40:18,144 - pages.contacts_page - INFO - Submitting edit mode
+2026-11-23 21:40:19,226 - conftest - INFO - Ending browser
+2026-11-23 21:40:21,379 - conftest - INFO - Starting browser
+2026-11-23 21:40:22,148 - pages.login_page - INFO - Opening login page
+2026-11-23 21:40:22,406 - pages.add_contact_page - INFO - Creating contact: 05546579882
+2026-11-23 21:40:22,406 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:40:24,158 - pages.contacts_page - INFO - Opening edit mode
+2026-11-23 21:40:24,261 - pages.contacts_page - INFO - Submitting edit mode
+2026-11-23 21:40:25,337 - conftest - INFO - Ending browser
+2026-11-23 21:40:27,510 - conftest - INFO - Starting browser
+2026-11-23 21:40:28,291 - pages.login_page - INFO - Opening login page
+2026-11-23 21:40:28,561 - tests.test_edit_contact - INFO - test_edit_contact_phone_field starts
+2026-11-23 21:40:28,562 - pages.add_contact_page - INFO - Creating contact: 05771837473
+2026-11-23 21:40:28,562 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:40:30,278 - pages.contacts_page - INFO - Opening edit mode
+2026-11-23 21:40:30,360 - pages.contacts_page - INFO - Submitting edit mode
+2026-11-23 21:40:31,438 - conftest - INFO - Ending browser
+2026-11-23 21:40:33,617 - conftest - INFO - Starting browser
+2026-11-23 21:40:34,646 - pages.login_page - INFO - Opening login page
+2026-11-23 21:40:34,891 - pages.add_contact_page - INFO - Creating contact: 05140120969
+2026-11-23 21:40:34,891 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:40:36,892 - pages.contacts_page - INFO - Opening edit mode
+2026-11-23 21:40:36,982 - pages.contacts_page - INFO - Submitting edit mode
+2026-11-23 21:40:38,074 - conftest - INFO - Ending browser
+2026-11-23 21:40:40,233 - conftest - INFO - Starting browser
+2026-11-23 21:40:41,222 - pages.login_page - INFO - Opening login page
+2026-11-23 21:40:41,481 - pages.add_contact_page - INFO - Creating contact: 05787780585
+2026-11-23 21:40:41,482 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:40:43,362 - pages.contacts_page - INFO - Opening edit mode
+2026-11-23 21:40:43,441 - pages.contacts_page - INFO - Submitting edit mode
+2026-11-23 21:40:44,525 - conftest - INFO - Ending browser
+2026-11-23 21:40:46,678 - conftest - INFO - Starting browser
+2026-11-23 21:40:47,454 - pages.login_page - INFO - Opening login page
+2026-11-23 21:40:47,718 - pages.add_contact_page - INFO - Creating contact: 05439211381
+2026-11-23 21:40:47,719 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:40:49,503 - pages.contacts_page - INFO - Opening edit mode
+2026-11-23 21:40:49,639 - pages.contacts_page - INFO - Submitting edit mode
+2026-11-23 21:41:00,820 - conftest - INFO - Ending browser
+2026-11-23 21:41:02,996 - conftest - INFO - Starting browser
+2026-11-23 21:41:03,961 - pages.login_page - INFO - Opening login page
+2026-11-23 21:41:04,319 - pages.add_contact_page - INFO - Creating contact: 05296365461
+2026-11-23 21:41:04,319 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:41:06,210 - pages.contacts_page - INFO - Opening edit mode
+2026-11-23 21:41:06,320 - pages.contacts_page - INFO - Submitting edit mode
+2026-11-23 21:41:17,518 - conftest - INFO - Ending browser
+2026-11-23 21:41:19,683 - conftest - INFO - Starting browser
+2026-11-23 21:41:20,387 - pages.login_page - INFO - Opening login page
+2026-11-23 21:41:21,449 - conftest - INFO - Ending browser
+2026-11-23 21:41:23,601 - conftest - INFO - Starting browser
+2026-11-23 21:41:24,296 - pages.login_page - INFO - Opening login page
+2026-11-23 21:41:25,574 - conftest - INFO - Ending browser
+2026-11-23 21:41:27,709 - conftest - INFO - Starting browser
+2026-11-23 21:41:28,394 - pages.login_page - INFO - Opening login page
+2026-11-23 21:41:29,674 - conftest - INFO - Ending browser
+2026-11-23 21:41:31,820 - conftest - INFO - Starting browser
+2026-11-23 21:41:32,613 - pages.login_page - INFO - Opening login page
+2026-11-23 21:41:33,872 - conftest - INFO - Ending browser
+2026-11-23 21:41:36,006 - conftest - INFO - Starting browser
+2026-11-23 21:41:37,817 - conftest - INFO - Ending browser
+2026-11-23 21:41:39,955 - conftest - INFO - Starting browser
+2026-11-23 21:41:42,363 - conftest - INFO - Ending browser
+2026-11-23 21:41:44,528 - conftest - INFO - Starting browser
+2026-11-23 21:41:46,520 - conftest - INFO - Ending browser
+2026-11-23 21:41:48,623 - conftest - INFO - Starting browser
+2026-11-23 21:41:50,614 - conftest - INFO - Ending browser
+2026-11-23 21:41:52,750 - conftest - INFO - Starting browser
+2026-11-23 21:41:54,458 - conftest - INFO - Ending browser
+2026-11-23 21:41:56,607 - conftest - INFO - Starting browser
+2026-11-23 21:41:58,616 - conftest - INFO - Ending browser
+2026-11-23 21:42:00,777 - conftest - INFO - Starting browser
+2026-11-23 21:42:03,098 - conftest - INFO - Ending browser
+2026-11-23 21:42:05,221 - conftest - INFO - Starting browser
+2026-11-23 21:42:07,257 - conftest - INFO - Ending browser
+2026-11-23 21:42:09,404 - conftest - INFO - Starting browser
+2026-11-23 21:42:10,145 - pages.login_page - INFO - Opening login page
+2026-11-23 21:42:12,234 - tests.test_remove_contact - INFO - test_remove_contact starts
+2026-11-23 21:42:13,307 - tests.test_remove_contact - INFO - Contacts before deleting : 11
+2026-11-23 21:42:13,307 - pages.contacts_page - INFO - Opening first contact
+2026-11-23 21:42:13,388 - pages.contacts_page - INFO - Removing current contact
+2026-11-23 21:42:14,445 - tests.test_remove_contact - INFO - Contacts after deleting : 10
+2026-11-23 21:42:14,446 - conftest - INFO - Ending browser
+2026-11-23 21:42:16,619 - conftest - INFO - Starting browser
+2026-11-23 21:42:17,427 - pages.login_page - INFO - Opening login page
+2026-11-23 21:42:20,588 - pages.contacts_page - INFO - Removing all contacts
+2026-11-23 21:42:20,598 - pages.contacts_page - INFO - Opening first contact
+2026-11-23 21:42:20,671 - pages.contacts_page - INFO - Removing current contact
+2026-11-23 21:42:21,761 - pages.contacts_page - INFO - Opening first contact
+2026-11-23 21:42:21,846 - pages.contacts_page - INFO - Removing current contact
+2026-11-23 21:42:22,920 - pages.contacts_page - INFO - Opening first contact
+2026-11-23 21:42:22,975 - pages.contacts_page - INFO - Removing current contact
+2026-11-23 21:42:24,044 - pages.contacts_page - INFO - Opening first contact
+2026-11-23 21:42:24,107 - pages.contacts_page - INFO - Removing current contact
+2026-11-23 21:42:25,173 - pages.contacts_page - INFO - Opening first contact
+2026-11-23 21:42:25,247 - pages.contacts_page - INFO - Removing current contact
+2026-11-23 21:42:26,320 - pages.contacts_page - INFO - Opening first contact
+2026-11-23 21:42:26,351 - pages.contacts_page - INFO - Removing current contact
+2026-11-23 21:42:27,394 - pages.contacts_page - INFO - Opening first contact
+2026-11-23 21:42:27,460 - pages.contacts_page - INFO - Removing current contact
+2026-11-23 21:42:28,515 - pages.contacts_page - INFO - Opening first contact
+2026-11-23 21:42:28,582 - pages.contacts_page - INFO - Removing current contact
+2026-11-23 21:42:29,645 - pages.contacts_page - INFO - Opening first contact
+2026-11-23 21:42:29,766 - pages.contacts_page - INFO - Removing current contact
+2026-11-23 21:42:30,844 - pages.contacts_page - INFO - Opening first contact
+2026-11-23 21:42:30,920 - pages.contacts_page - INFO - Removing current contact
+2026-11-23 21:42:52,042 - conftest - INFO - Ending browser
+2026-11-23 21:43:35,358 - conftest - INFO - Starting browser
+2026-11-23 21:43:36,096 - pages.login_page - INFO - Opening login page
+2026-11-23 21:43:36,482 - conftest - INFO - Ending browser
+2026-11-23 21:43:57,455 - conftest - INFO - Starting browser
+2026-11-23 21:43:58,248 - pages.login_page - INFO - Opening login page
+2026-11-23 21:43:58,521 - pages.add_contact_page - INFO - Creating contact: 05189735178
+2026-11-23 21:43:58,521 - pages.add_contact_page - INFO - Opening login form
+2026-11-23 21:44:10,019 - conftest - INFO - Ending browser
+2026-11-26 18:43:49,184 - conftest - INFO - Starting browser
+2026-11-26 18:43:52,891 - pages.login_page - INFO - Opening login page
+2026-11-26 18:43:53,815 - tests.test_contact_page - INFO - test_add_contact_success starts
+2026-11-26 18:43:53,815 - pages.add_contact_page - INFO - Creating contact: 0987654329846
+2026-11-26 18:43:53,815 - pages.add_contact_page - INFO - Opening login form
+2026-11-26 18:43:55,683 - conftest - INFO - Ending browser
+2026-11-26 19:06:42,703 - conftest - INFO - Starting browser
+2026-11-26 19:06:44,002 - pages.login_page - INFO - Opening login page
+2026-11-26 19:06:44,667 - conftest - INFO - Ending browser
+2026-11-26 19:07:48,401 - conftest - INFO - Starting browser
+2026-11-26 19:07:49,834 - pages.login_page - INFO - Opening login page
+2026-11-26 19:07:50,292 - tests.test_contact_page - INFO - test_add_contact_success starts
+2026-11-26 19:07:50,293 - pages.add_contact_page - INFO - Creating contact: 05143863337
+2026-11-26 19:07:50,293 - pages.add_contact_page - INFO - Opening login form
+2026-11-26 19:07:52,283 - conftest - INFO - Ending browser
+2026-11-26 19:07:54,415 - conftest - INFO - Starting browser
+2026-11-26 19:07:55,511 - pages.login_page - INFO - Opening login page
+2026-11-26 19:07:55,852 - tests.test_contact_page - INFO - test_add_contact_success starts
+2026-11-26 19:07:55,853 - pages.add_contact_page - INFO - Creating contact: 
+2026-11-26 19:07:55,853 - pages.add_contact_page - INFO - Opening login form
+2026-11-26 19:07:57,974 - conftest - INFO - Ending browser
+2026-11-30 18:43:50,864 - conftest - INFO - Starting browser
+2026-11-30 18:43:53,456 - root - INFO - Testing successful registration
+2026-11-30 18:43:53,456 - pages.login_page - INFO - Opening login page
+2026-11-30 18:43:55,074 - conftest - INFO - Ending browser
+2026-11-30 18:44:52,624 - conftest - INFO - Starting browser
+2026-11-30 18:44:52,629 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: C:\Users\bilyk\PycharmProjects\QA54_PhoneBook\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+2026-11-30 18:44:52,629 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: C:\Users\bilyk\PycharmProjects\QA54_PhoneBook\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser chrome --debug --language-binding python --output json
+2026-11-30 18:44:52,662 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2026-11-30 18:44:52,662 - selenium.webdriver.common.selenium_manager - DEBUG - chrome detected at C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-11-30 18:44:52,662 - selenium.webdriver.common.selenium_manager - DEBUG - Detected browser: chrome 158.0.8127.88
+2026-11-30 18:44:52,662 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 158.0.8127.88
+2026-11-30 18:44:52,662 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 158.0.8127.88 already in the cache
+2026-11-30 18:44:52,662 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: C:\Users\bilyk\.cache\selenium\chromedriver\win64\158.0.8127.88\chromedriver.exe
+2026-11-30 18:44:52,662 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-11-30 18:44:52,666 - selenium.webdriver.common.service - DEBUG - Started executable: `C:\Users\bilyk\.cache\selenium\chromedriver\win64\158.0.8127.88\chromedriver.exe` in a child process with pid: 38136 using 0 to output -3
+2026-11-30 18:44:52,687 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe', 'args': []}}}}
+2026-11-30 18:44:52,688 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:50264
+2026-11-30 18:44:52,994 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session HTTP/1.1" 200 0
+2026-11-30 18:44:52,994 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"158.0.8127.88","chrome":{"chromedriverVersion":"158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})","userDataDir":"C:\\Users\\bilyk\\AppData\\Local\\Temp\\scoped_dir38136_450198828"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:50267"},"goog:processID":700,"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36","webauthn:extension:cmtgKey":true,"webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"ecd10661ad4fc7d8bad65ca376b60e6f"}} | headers=HTTPHeaderDict({'Content-Length': '1063', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:52,994 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:52,995 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/timeouts {'implicit': 10000}
+2026-11-30 18:44:52,995 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/timeouts HTTP/1.1" 200 0
+2026-11-30 18:44:52,995 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:52,995 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:52,995 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/window/maximize {}
+2026-11-30 18:44:53,122 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/window/maximize HTTP/1.1" 200 0
+2026-11-30 18:44:53,122 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":{"height":1408,"width":2576,"x":-8,"y":-8}} | headers=HTTPHeaderDict({'Content-Length': '52', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:53,122 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:53,122 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/url {'url': 'https://telranedu.pages.dev/'}
+2026-11-30 18:44:53,594 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/url HTTP/1.1" 200 0
+2026-11-30 18:44:53,594 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:53,594 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:53,595 - root - INFO - Testing successful registration
+2026-11-30 18:44:53,595 - pages.login_page - INFO - Opening login page
+2026-11-30 18:44:53,595 - pages.base_page - DEBUG - Clicking on ('css selector', "a[href='/login']")
+2026-11-30 18:44:53,595 - utils.selenium_listener - DEBUG - Driver find: by=css selector, value-a[href='/login'], driver-<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:53,595 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element {'using': 'css selector', 'value': "a[href='/login']"}
+2026-11-30 18:44:53,638 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element HTTP/1.1" 200 0
+2026-11-30 18:44:53,638 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.15"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:53,639 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:53,639 - utils.selenium_listener - DEBUG - Driver find: element=<selenium.webdriver.remote.webelement.WebElement (session="ecd10661ad4fc7d8bad65ca376b60e6f", element="f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.15")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:53,639 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.15/click {}
+2026-11-30 18:44:53,705 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.15/click HTTP/1.1" 200 0
+2026-11-30 18:44:53,706 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:53,706 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:53,706 - pages.base_page - DEBUG - Filling ('css selector', "input[name='email']") with test1@gg.com
+2026-11-30 18:44:53,706 - utils.selenium_listener - DEBUG - Driver find: by=css selector, value-input[name='email'], driver-<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:53,706 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element {'using': 'css selector', 'value': "input[name='email']"}
+2026-11-30 18:44:53,759 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element HTTP/1.1" 200 0
+2026-11-30 18:44:53,759 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.28"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:53,759 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:53,759 - utils.selenium_listener - DEBUG - Driver cnange_value_of:: element=<selenium.webdriver.remote.webelement.WebElement (session="ecd10661ad4fc7d8bad65ca376b60e6f", element="f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.28")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:53,760 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.28/clear {}
+2026-11-30 18:44:53,832 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.28/clear HTTP/1.1" 200 0
+2026-11-30 18:44:53,832 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:53,832 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:53,832 - utils.selenium_listener - DEBUG - Driver find: by=css selector, value-input[name='email'], driver-<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:53,832 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element {'using': 'css selector', 'value': "input[name='email']"}
+2026-11-30 18:44:53,837 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element HTTP/1.1" 200 0
+2026-11-30 18:44:53,837 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.28"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:53,837 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:53,837 - utils.selenium_listener - DEBUG - Driver cnange_value_of:: element=<selenium.webdriver.remote.webelement.WebElement (session="ecd10661ad4fc7d8bad65ca376b60e6f", element="f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.28")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:53,837 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.28/value {'text': 'test1@gg.com', 'value': ['t', 'e', 's', 't', '1', '@', 'g', 'g', '.', 'c', 'o', 'm']}
+2026-11-30 18:44:53,880 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.28/value HTTP/1.1" 200 0
+2026-11-30 18:44:53,880 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:53,880 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:53,880 - pages.base_page - DEBUG - Filling ('css selector', "input[name='password']") with Aa_1234!
+2026-11-30 18:44:53,880 - utils.selenium_listener - DEBUG - Driver find: by=css selector, value-input[name='password'], driver-<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:53,880 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element {'using': 'css selector', 'value': "input[name='password']"}
+2026-11-30 18:44:53,887 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element HTTP/1.1" 200 0
+2026-11-30 18:44:53,887 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.30"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:53,887 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:53,888 - utils.selenium_listener - DEBUG - Driver cnange_value_of:: element=<selenium.webdriver.remote.webelement.WebElement (session="ecd10661ad4fc7d8bad65ca376b60e6f", element="f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.30")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:53,888 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.30/clear {}
+2026-11-30 18:44:54,005 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.30/clear HTTP/1.1" 200 0
+2026-11-30 18:44:54,005 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:54,005 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:54,005 - utils.selenium_listener - DEBUG - Driver find: by=css selector, value-input[name='password'], driver-<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:54,005 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element {'using': 'css selector', 'value': "input[name='password']"}
+2026-11-30 18:44:54,010 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element HTTP/1.1" 200 0
+2026-11-30 18:44:54,010 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.30"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:54,010 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:54,010 - utils.selenium_listener - DEBUG - Driver cnange_value_of:: element=<selenium.webdriver.remote.webelement.WebElement (session="ecd10661ad4fc7d8bad65ca376b60e6f", element="f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.30")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:54,010 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.30/value {'text': 'Aa_1234!', 'value': ['A', 'a', '_', '1', '2', '3', '4', '!']}
+2026-11-30 18:44:54,043 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.30/value HTTP/1.1" 200 0
+2026-11-30 18:44:54,043 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:54,044 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:54,044 - pages.base_page - DEBUG - Clicking on ('css selector', "button[name='login']")
+2026-11-30 18:44:54,044 - utils.selenium_listener - DEBUG - Driver find: by=css selector, value-button[name='login'], driver-<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:54,044 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element {'using': 'css selector', 'value': "button[name='login']"}
+2026-11-30 18:44:54,049 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element HTTP/1.1" 200 0
+2026-11-30 18:44:54,050 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.33"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:54,050 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:54,050 - utils.selenium_listener - DEBUG - Driver find: element=<selenium.webdriver.remote.webelement.WebElement (session="ecd10661ad4fc7d8bad65ca376b60e6f", element="f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.33")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:54,050 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.33/click {}
+2026-11-30 18:44:54,093 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element/f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.33/click HTTP/1.1" 200 0
+2026-11-30 18:44:54,094 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:54,094 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:54,094 - utils.selenium_listener - DEBUG - Driver find: by=xpath, value-//*[text()='Sign Out'], driver-<selenium.webdriver.chrome.webdriver.WebDriver (session="ecd10661ad4fc7d8bad65ca376b60e6f")>
+2026-11-30 18:44:54,094 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/element {'using': 'xpath', 'value': "//*[text()='Sign Out']"}
+2026-11-30 18:44:54,863 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/element HTTP/1.1" 200 0
+2026-11-30 18:44:54,863 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.56"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:54,863 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:54,864 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f/execute/sync {'script': '/* isDisplayed */return ((function () {\nvar __seleniumAtom = (() => {\n  var __defProp = Object.defin...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.A648C8509E2A4D1838BB7AFE1ECC2153.d.F2DF630811AA26B373EE06E0C7DA572E.e.56'}]}
+2026-11-30 18:44:54,870 - urllib3.connectionpool - DEBUG - http://localhost:50264 "POST /session/ecd10661ad4fc7d8bad65ca376b60e6f/execute/sync HTTP/1.1" 200 0
+2026-11-30 18:44:54,870 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:54,870 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:44:54,871 - conftest - INFO - Ending browser
+2026-11-30 18:44:54,871 - selenium.webdriver.remote.remote_connection - DEBUG - DELETE http://localhost:50264/session/ecd10661ad4fc7d8bad65ca376b60e6f {}
+2026-11-30 18:44:54,995 - urllib3.connectionpool - DEBUG - http://localhost:50264 "DELETE /session/ecd10661ad4fc7d8bad65ca376b60e6f HTTP/1.1" 200 0
+2026-11-30 18:44:54,995 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-11-30 18:44:54,995 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2026-11-30 18:54:59,147 - conftest - INFO - Starting browser
+2026-11-30 18:55:00,118 - root - INFO - Testing successful registration
+2026-11-30 18:55:00,119 - pages.login_page - INFO - Opening login page
+2026-11-30 18:55:01,944 - conftest - INFO - Ending browser
