@@ -29,4 +29,4 @@ jobs:
           python-version: "3.14"
       - run: pip install -r requirements.txt
 
-      - run: pytest tests/test_login.py --browser chrome --headless
+      - run: pytest tests/test_login.py --browser edge --headless
