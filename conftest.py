@@ -27,7 +27,7 @@ def pytest_addoption(parser):
         "--browser",
         action="store",
         default="chrome",
-        choices=["chrome", "firefox", "edge"],
+        choices=["chrome", "edge"],
         help="browser to run tests on Chrome,Edge or Firefox"
     )
     parser.addoption(
@@ -47,8 +47,8 @@ def driver(request):
         if headless:
             options.add_argument("--headless=new")
         driver = webdriver.Chrome(options=options)
-    elif browser_name == "firefox":
-        options = webdriver.FirefoxOptions()
+    elif browser_name == "edge":
+        options = webdriver.EdgeOptions()
         if headless:
             options.add_argument("--headless")
         driver = webdriver.Firefox(options=options)
