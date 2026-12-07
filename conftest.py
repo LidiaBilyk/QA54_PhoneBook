@@ -28,22 +28,32 @@ def pytest_addoption(parser):
         action="store",
         default="chrome",
         choices=["chrome", "firefox", "edge"],
-        help="browser to run tests on Chrome or Firefox"
+        help="browser to run tests on Chrome,Edge or Firefox"
+    )
+    parser.addoption(
+        "--headless",
+        action="store_true",
+        help="run browser in headless mode"
     )
 
 
 @pytest.fixture
 def driver(request):
-    browser_name = request.config.getoption("browser").lower()
-    logger.info("Starting browser")
+    browser_name = request.config.getoption("--browser").lower()
+    headless = request.config.getoption("--headless")
+    logger.info("Start browser")
     if browser_name == "chrome":
-        driver = webdriver.Chrome()
+        options = webdriver.ChromeOptions()
+        if headless:
+            options.add_argument("--headless=new")
+        driver = webdriver.Chrome(options=options)
     elif browser_name == "firefox":
-        driver = webdriver.Firefox()
-    elif browser_name == "edge":
-        driver = webdriver.Edge()
+        options = webdriver.FirefoxOptions()
+        if headless:
+            options.add_argument("--headless")
+        driver = webdriver.Firefox(options=options)
     else:
-        raise Exception(f" browser_name:{browser_name}")
+        raise Exception(f"Browser_name:{browser_name}")
     # driver = webdriver.Chrome()
     driver.implicitly_wait(10)
     driver.maximize_window()
