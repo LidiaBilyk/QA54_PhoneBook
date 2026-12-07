@@ -2,6 +2,9 @@ name: UI Tests
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+#    - cron: '0 8 * * 1-5'
 
 jobs:
   test-chrome:
