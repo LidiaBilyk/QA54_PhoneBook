@@ -51,7 +51,7 @@ def driver(request):
         options = webdriver.EdgeOptions()
         if headless:
             options.add_argument("--headless")
-        driver = webdriver.Firefox(options=options)
+        driver = webdriver.Edge(options=options)
     else:
         raise Exception(f"Browser_name:{browser_name}")
     # driver = webdriver.Chrome()
