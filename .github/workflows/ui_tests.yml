@@ -32,7 +32,7 @@ jobs:
 
 
   test-edge:
-    runs-on: x64windows-latest
+    runs-on: windows-latest
 
     steps:
       - uses: actions/checkout@v4
