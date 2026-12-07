@@ -15,11 +15,11 @@ jobs:
           python-version: "3.14"
       - run: pip install -r requirements.txt
 
-      - run: pytest tests/test_login.py --browser chrome --headless
+      - run: pytest tests/test_login.py --browser chrome --headless --alluredir=allure-results
 
 
   test-edge:
-    runs-on: ubuntu-latest
+    runs-on: windows11
 
     steps:
       - uses: actions/checkout@v4
