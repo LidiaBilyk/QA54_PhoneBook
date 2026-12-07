@@ -20,7 +20,7 @@ jobs:
 
       - run: pytest tests/test_login.py --browser chrome --headless --alluredir=allure-results
 
-      - run: pytest tests/test_login.py --browser chrome --headless --alluredir=allure-results
+#      - run: pytest tests/test_login.py --browser chrome --headless --alluredir=allure-results
 
       - name: Upload diagnostic (Chrome)
         if: always()
